@@ -1,0 +1,4 @@
+﻿sku,status,old_price,old_stock,new_price,new_stock
+001,changed,10,3,11,0
+003,missing,8,1,,
+004,added,,,14,4
