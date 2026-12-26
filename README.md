@@ -1,5 +1,9 @@
 # Python tools and web application demos
 
+## Python tools
+
+[Prom Price Converter](https://github.com/chbvskdev/prom-price-converter) turns supplier CSV and XML files into Prom.ua import files. It checks duplicate SKUs, prices and stock before writing the catalog. Compare the [supplier CSV](https://github.com/chbvskdev/prom-price-converter/blob/main/examples/supplier.csv) with the [generated XML](https://github.com/chbvskdev/prom-price-converter/blob/main/examples/expected/prom.xml).
+
 [Supplier price check](price-check/) includes runnable Python code, sample files, tests and an example report. Start here for a quick review of my data work.
 
 ## Web applications
