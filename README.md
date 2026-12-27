@@ -1,28 +1,30 @@
-# Python tools and web application demos
+# Python-інструменти та приклади вебпроєктів
 
-## Python tools
+**Українська** | [English](README.en.md)
 
-[Prom Price Converter](https://github.com/chbvskdev/prom-price-converter) turns supplier CSV and XML files into Prom.ua import files. It checks duplicate SKUs, prices and stock before writing the catalog. Compare the [supplier CSV](https://github.com/chbvskdev/prom-price-converter/blob/main/examples/supplier.csv) with the [generated XML](https://github.com/chbvskdev/prom-price-converter/blob/main/examples/expected/prom.xml).
+## Інструменти на Python
 
-[Supplier price check](price-check/) includes runnable Python code, sample files, tests and an example report. Start here for a quick review of my data work.
+[Prom Price Converter](https://github.com/chbvskdev/prom-price-converter) перетворює прайси постачальників у форматі CSV або XML на файли для імпорту в Prom.ua. Перед збереженням перевіряє дублікати артикулів, ціни та наявність. Порівняйте [вхідний CSV](https://github.com/chbvskdev/prom-price-converter/blob/main/examples/supplier.csv) і [готовий XML](https://github.com/chbvskdev/prom-price-converter/blob/main/examples/expected/prom.xml).
 
-## Live websites
+[Price Check — перевірка прайсу](price-check/) порівнює дві версії товарного каталогу. У проєкті є код, приклади файлів, тести та зразок звіту.
 
-[Plyn · Плин](https://chbvskdev.github.io/plyn/) is a Ukrainian café demo for mobile and desktop. [Open the menu](https://chbvskdev.github.io/plyn/#menu), choose a drink size and milk, and adjust the basket total. No sign-in or checkout.
+## Сайти
 
-[QR code for the menu](https://chbvskdev.github.io/plyn/plyn-menu.png) · [Source code](https://github.com/chbvskdev/plyn)
+[Плин](https://chbvskdev.github.io/plyn/) — сайт вигаданої кав’ярні для телефону та комп’ютера. У [меню](https://chbvskdev.github.io/plyn/#menu) можна обрати напій, розмір і молоко та змінювати кошик. Вхід та оформлення замовлення не потрібні.
 
-[Kolo · Коло](https://chbvskdev.github.io/kolo/) is a mobile-friendly Ukrainian ceramics storefront. Browse a fictional collection, select a product and quantity, and keep a mixed basket in the browser. No account or real payments; the checkout form does not send orders. [Source code](https://github.com/chbvskdev/kolo).
+[QR-код меню](https://chbvskdev.github.io/plyn/plyn-menu.png) · [Вихідний код](https://github.com/chbvskdev/plyn)
 
-## Web application walkthroughs
+[Коло](https://chbvskdev.github.io/kolo/) — приклад магазину кераміки, адаптований для телефону. Можна переглянути товари, обрати колір і кількість та додати різні позиції в кошик. Бренд і товари вигадані; форма не надсилає замовлення та не приймає оплату. [Вихідний код](https://github.com/chbvskdev/kolo).
 
-These are local demos with fictional data. Each link opens a screenshot walkthrough. The web app source code is not included.
+## Огляди вебзастосунків
 
-| Demo | Workflow |
+Локальні демонстраційні проєкти з вигаданими даними. Посилання ведуть на огляди зі скриншотами; вихідний код цих застосунків не включений.
+
+| Проєкт | Сценарій |
 |---|---|
-| [Northline](northline/) | Import orders, filter sales, export rows |
-| [Stockroom](stockroom/) | Review inventory and stock movements |
-| [Slotwise](slotwise/) | Schedule appointments and manage bookings |
-| [Dealdesk](dealdesk/) | Review opportunities, contacts and follow-ups |
+| [Northline](northline/) | Імпорт замовлень, фільтрування продажів, експорт рядків |
+| [Stockroom](stockroom/) | Перегляд залишків і руху товарів |
+| [Slotwise](slotwise/) | Розклад і керування записами |
+| [Dealdesk](dealdesk/) | Огляд потенційних угод, контактів і подальших дій |
 
-![Northline sales report](northline/screenshots/dashboard-desktop.png)
+![Звіт про продажі Northline](northline/screenshots/dashboard-desktop.png)
