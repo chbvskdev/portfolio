@@ -6,7 +6,13 @@
 
 [Supplier price check](price-check/) includes runnable Python code, sample files, tests and an example report. Start here for a quick review of my data work.
 
-## Web applications
+## Live website
+
+[Plyn · Плин](https://chbvskdev.github.io/plyn/) is a Ukrainian café demo for mobile and desktop. [Open the menu](https://chbvskdev.github.io/plyn/#menu), choose a drink size and milk, and adjust the basket total. No sign-in or checkout.
+
+[QR code for the menu](https://chbvskdev.github.io/plyn/plyn-menu.png) · [Source code](https://github.com/chbvskdev/plyn)
+
+## Web application walkthroughs
 
 These are local demos with fictional data. Each link opens a screenshot walkthrough. The web app source code is not included.
 
